@@ -1,0 +1,14 @@
+metric,value
+total_source_rows,1067371
+valid_purchase_rows,779425
+excluded_rows,287946
+is_missing_customer,243007
+is_cancellation,19494
+is_negative_quantity,22950
+is_nonpositive_quantity,22950
+is_nonpositive_price,6207
+is_missing_date,0
+is_duplicate,34335
+is_duplicate_within_sheet,12133
+is_cross_sheet_duplicate,22202
+unique_purchase_customers,5878

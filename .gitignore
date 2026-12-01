@@ -1,0 +1,53 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Never publish credentials or keys
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+**/secrets.toml
+*.pem
+*.key
+*.p12
+
+# Local transaction data and generated pipeline outputs
+/data/raw/*
+/data/interim/*
+/data/processed/*
+!/data/raw/.gitkeep
+!/data/interim/.gitkeep
+!/data/processed/.gitkeep
+/models/*
+!/models/.gitkeep
+*.xlsx
+*.xls
+*.parquet
+*.sqlite
+*.sqlite3
+
+# Binary model files: reproducible locally, never loaded in the public demo
+*.joblib
+*.pkl
+
+# Local customer-level prediction and explanation exports
+/reports/milestone5/
+/reports/milestone4/test_predictions.csv
+/reports/figures/*
+!/reports/figures/.gitkeep
+
+# Intentionally tracked: reviewed aggregate statistics and wholly synthetic
+# individual records under dashboard/demo_data/.

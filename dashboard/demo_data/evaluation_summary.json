@@ -1,0 +1,58 @@
+{
+  "model": "random_forest_train_only_plus_sigmoid_validation_only",
+  "original_milestone4_selected_model": "random_forest",
+  "base_fit_split": "train",
+  "calibration_fit_split": "validation",
+  "followup_evaluation_split": "test_already_seen_in_milestone4",
+  "calibration_method": "logistic_sigmoid_on_logit_raw_probability",
+  "features": [
+    "recency_days",
+    "tenure_days",
+    "frequency_30d",
+    "frequency_90d",
+    "frequency_180d",
+    "spend_30d",
+    "spend_90d",
+    "spend_180d",
+    "avg_order_value_180d",
+    "max_order_value_180d",
+    "active_months_180d"
+  ],
+  "scenario_value_cap_95th_train_aov_gbp": 993.835,
+  "validation_raw": {
+    "n": 3667,
+    "observed_rate": 0.41096263976002184,
+    "mean_predicted_risk": 0.4518520275611195,
+    "calibration_gap_pp": 4.088938780109763,
+    "brier_score": 0.2012562834061879,
+    "average_precision": 0.6220533939789009,
+    "roc_auc": 0.7451261397429281
+  },
+  "validation_calibrated_in_sample": {
+    "n": 3667,
+    "observed_rate": 0.41096263976002184,
+    "mean_predicted_risk": 0.4109655201619761,
+    "calibration_gap_pp": 0.00028804019542305603,
+    "brier_score": 0.19990211594318955,
+    "average_precision": 0.6220533939789009,
+    "roc_auc": 0.7451261397429281
+  },
+  "test_raw": {
+    "n": 3948,
+    "observed_rate": 0.34194528875379937,
+    "mean_predicted_risk": 0.4600774661937701,
+    "calibration_gap_pp": 11.813217743997074,
+    "brier_score": 0.20680086891831775,
+    "average_precision": 0.5442751237145104,
+    "roc_auc": 0.735107917771505
+  },
+  "test_calibrated_exploratory": {
+    "n": 3948,
+    "observed_rate": 0.34194528875379937,
+    "mean_predicted_risk": 0.41898355726684783,
+    "calibration_gap_pp": 7.703826851304846,
+    "brier_score": 0.19804992172479513,
+    "average_precision": 0.5442751237145104,
+    "roc_auc": 0.735107917771505
+  }
+}

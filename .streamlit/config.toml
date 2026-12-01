@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#0B8290"
+backgroundColor = "#F7FAFD"
+secondaryBackgroundColor = "#EAF3F7"
+textColor = "#17324D"
+font = "sans serif"
+
+[server]
+headless = true
+
+[client]
+# Hide Streamlit developer controls, including the top-right Deploy button.
+toolbarMode = "viewer"

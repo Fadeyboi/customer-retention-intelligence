@@ -1,0 +1,10 @@
+metric,value
+total_rows,1067371
+duplicate_rows,34335
+missing_customer_ids,243007
+cancellation_rows,19494
+negative_quantities,22950
+zero_or_negative_prices,6207
+missing_invoice_dates,0
+unique_customers,5942
+unique_invoices,53628

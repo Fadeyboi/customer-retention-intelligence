@@ -1,0 +1,38 @@
+{
+  "selected_model": "random_forest",
+  "selected_using": "validation_average_precision",
+  "final_fit": "train_plus_validation",
+  "test_evaluated_once": true,
+  "features": [
+    "recency_days",
+    "tenure_days",
+    "frequency_30d",
+    "frequency_90d",
+    "frequency_180d",
+    "spend_30d",
+    "spend_90d",
+    "spend_180d",
+    "avg_order_value_180d",
+    "max_order_value_180d",
+    "active_months_180d"
+  ],
+  "test_metrics": {
+    "n": 3948,
+    "churn_rate": 0.34194528875379937,
+    "average_precision": 0.5370377800454436,
+    "roc_auc": 0.7367567644626921,
+    "brier_score": 0.19772987937600417,
+    "precision_at_top_10pct": 0.579746835443038,
+    "recall_at_top_10pct": 0.16962962962962963
+  },
+  "split_row_counts": {
+    "test": 3948,
+    "train": 18043,
+    "validation": 3667
+  },
+  "split_churn_rates": {
+    "test": 0.34194528875379937,
+    "train": 0.4538047996452918,
+    "validation": 0.41096263976002184
+  }
+}

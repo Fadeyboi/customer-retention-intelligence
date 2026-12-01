@@ -1,0 +1,7 @@
+# Community Cloud reads requirements relative to dashboard/app.py.
+# Keep the public-facing dashboard independent of heavy training dependencies.
+# Select Python 3.11 in Streamlit Community Cloud Advanced settings.
+streamlit==1.51.0
+pandas>=2.2,<3
+numpy>=1.26,<3
+plotly>=6.0,<7
